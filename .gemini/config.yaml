@@ -1,0 +1,13 @@
+# Gemini Code Assist 設定。
+# agent-config の init-repo/skills/init-repo/templates/gemini-config.yaml を source-of-truth とし、
+# 各リポジトリの .gemini/config.yaml にこの内容を配置する。
+# 配布は scripts/distribute-gemini-config.sh で行う。
+
+have_fun: false
+code_review:
+  disable: false                       # /gemini review コマンドは生かす
+  comment_severity_threshold: MEDIUM   # MEDIUM 以上のみコメント
+  pull_request_opened:
+    summary: false
+    code_review: false
+    help: false
